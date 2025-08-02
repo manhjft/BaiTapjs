@@ -1,0 +1,52 @@
+*{
+    margin: 0px;
+}
+
+body{
+    background: linear-gradient(to right, #007BFF, #8A2BE2);
+}
+a{
+    text-decoration: none;
+}
+img{
+    max-width: 100%;
+}
+.logo{
+  
+  
+  width: 50px;
+  
+}
+a:hover{
+    color: #FFA000;
+}
+.header {
+    display: flex;
+    justify-content: center; /* Căn giữa theo chiều ngang */
+    align-items: center; /* Căn giữa theo chiều dọc */
+    background:  #333;
+    padding: 10px 0; 
+}
+
+.nav {
+  background: #333;
+  display: flex;
+  padding: 15px 30px;
+}
+
+.nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  list-style: none;
+}
+
+.nav li a {
+  display: block;
+  padding: 15px 20px;
+  color: white;
+  text-decoration: none;
+}
+
+.nav li a:hover {
+  background: #444;
+}
