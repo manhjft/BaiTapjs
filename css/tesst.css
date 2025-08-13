@@ -1,0 +1,35 @@
+body{
+    font-size: 14px;
+    font-family: sans-serif;
+    
+}
+
+.item{
+    background-color: #43434340;
+}
+.item h3{
+    font-size: 0.9rem;
+}
+.item img{
+    transform: translate(150px,-100px);
+}
+img{
+    max-width: 100%;
+}
+ .card-img-top {
+            height: 200px;
+            object-fit: contain;
+            background-color: #fff;
+        }
+.card {
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+}
+.card-body {
+            flex: 1;
+}
+button{
+    width: 200px;
+    height: 50px;
+}
